@@ -1,1 +1,1 @@
-#Repoaitorio Redes Neuronales
+#Repositorio Redes Neuronales
